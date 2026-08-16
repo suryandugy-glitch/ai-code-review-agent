@@ -1,0 +1,14 @@
+run = "python main.py review --file examples/vulnerable_code.py"
+language = "python3"
+entrypoint = "main.py"
+
+[nix]
+channel = "stable-22_11"
+
+[deployment]
+run = ["python", "main.py", "review", "--file", "examples/vulnerable_code.py"]
+deploymentTarget = "cloudrun"
+
+[[ports]]
+localPort = 8080
+externalPort = 80

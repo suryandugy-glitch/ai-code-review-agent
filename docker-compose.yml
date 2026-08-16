@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  ai-code-review:
+    build: .
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+    volumes:
+      - ./examples:/app/examples
+      - ./output:/app/output
+    command: python main.py review --file examples/vulnerable_code.py

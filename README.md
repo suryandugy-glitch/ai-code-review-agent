@@ -8,6 +8,15 @@ A sophisticated multi-agent AI system that performs intelligent code reviews usi
 
 ![AI Code Review Banner](https://via.placeholder.com/1200x400/667eea/ffffff?text=AI+Code+Review+Agent+System)
 
+## 🚀 One-Click Deploy & Run
+
+[![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/chakrabortydisha841-tech/ai-code-review-agent)
+[![Run on Repl.it](https://repl.it/badge/github/chakrabortydisha841-tech/ai-code-review-agent)](https://repl.it/github/chakrabortydisha841-tech/ai-code-review-agent)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=chakrabortydisha841-tech/ai-code-review-agent)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/template/new?template=https://github.com/chakrabortydisha841-tech/ai-code-review-agent)
+
+**🎯 No setup required!** Click any button above to run the agent instantly in the cloud.
+
 ## ✨ Features
 
 ### 🔒 Security Agent
@@ -39,7 +48,28 @@ A sophisticated multi-agent AI system that performs intelligent code reviews usi
 
 ## 🚀 Quick Start
 
-### Installation
+### Option 1: One-Click Cloud Deploy (Recommended) ⚡
+
+Click any badge above to instantly run in the cloud:
+- **Gitpod**: Full IDE in browser, auto-installs dependencies
+- **Repl.it**: Simple online Python environment  
+- **GitHub Codespaces**: VS Code in the cloud (requires GitHub account)
+- **Railway**: Deploy as a service
+
+Just set your `ANTHROPIC_API_KEY` in the environment variables and you're ready!
+
+### Option 2: Docker (No Python Setup) 🐳
+
+```bash
+docker-compose up
+```
+
+Set your API key in `.env` file:
+```
+ANTHROPIC_API_KEY=your-api-key-here
+```
+
+### Option 3: Local Installation
 
 ```bash
 git clone https://github.com/chakrabortydisha841-tech/ai-code-review-agent.git
